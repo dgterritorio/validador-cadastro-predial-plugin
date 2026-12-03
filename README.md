@@ -33,7 +33,7 @@ O plugin tem duas funcionalidades distintas e, por isso, tem desde logo dois sep
 # Separador Edição
 Esta opção permite corrigir inconsistências topológicas nos polígonos.
 </p>
-<img width="443" height="396" alt="image" src="https://github.com/user-attachments/assets/deba743c-1950-4640-b342-b209a1c708ac" />
+<img width="487" height="318" alt="image" src="https://github.com/user-attachments/assets/4b5b2658-4684-43b6-a023-88654cac2091" />
 
 
 
@@ -91,7 +91,8 @@ Como resultado dos procedimentos automáticos aplicados, o novo ficheiro GeoPack
 # Separador de Validação
 Esta opção permite identificar os critérios que não estão a ser cumpridos, e que estão definidos na etapa 5 - Validação, da Plataforma de Conservação Cadastral Predial.
 </p>
-<img width="443" height="400" alt="image" src="https://github.com/user-attachments/assets/9a1ae25b-74f0-4866-a7e5-e889ec87b58c" />
+<img width="487" height="318" alt="image" src="https://github.com/user-attachments/assets/b96b117e-01af-48ad-a262-70f6dc72c131" />
+
 </p>
 As Validações geometricas e não geométricas a efetuar sobre o ficheiro GeoPackage a submeter, abrangem os seguintes parâmetros:
 
